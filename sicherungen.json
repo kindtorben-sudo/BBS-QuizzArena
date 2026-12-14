@@ -1,0 +1,355 @@
+{
+  "title": "EL251 – Sicherungen & Schutzmaßnahmen",
+  "questions": [
+    {
+      "category": "Grundlagen",
+      "question": "Wofür steht LS?",
+      "answer": "Leitungsschutzschalter",
+      "points": 100,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Grundlagen",
+      "question": "Welche zwei Fehlerfälle deckt ein LS ab?",
+      "answer": "Überlast und Kurzschluss",
+      "points": 100,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Grundlagen",
+      "question": "Welches Bauteil löst thermisch aus?",
+      "answer": "Bimetall",
+      "points": 100,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Grundlagen",
+      "question": "Welcher Auslöser reagiert bei hohen Kurzschlussströmen?",
+      "answer": "Elektromagnetischer Auslöser",
+      "points": 100,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Grundlagen",
+      "question": "Nenne drei Bauarten von Schmelzsicherungen.",
+      "answer": "NEOZED, DIAZED, NH",
+      "points": 100,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Grundlagen",
+      "question": "Welche Kennmelderfarbe hat eine 16-A-Schmelzsicherung?",
+      "answer": "Grau",
+      "points": 100,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Grundlagen",
+      "question": "Welche Kennmelderfarbe hat eine 25-A-Schmelzsicherung?",
+      "answer": "Gelb",
+      "points": 100,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Grundlagen",
+      "question": "Was bedeutet gG?",
+      "answer": "Ganzbereichsschutz für Kabel und Leitungen",
+      "points": 100,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Grundlagen",
+      "question": "Wozu dient eine Passhülse?",
+      "answer": "Verhindert Einsatz einer Sicherung mit zu hohem Bemessungsstrom",
+      "points": 100,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Grundlagen",
+      "question": "Welchen Vorteil hat ein LS gegenüber einer Schmelzsicherung?",
+      "answer": "Nach Fehlerbeseitigung wieder einschaltbar",
+      "points": 100,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Fachverständnis",
+      "question": "Was bedeutet 16 bei B16?",
+      "answer": "Bemessungsstrom 16 A",
+      "points": 200,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Fachverständnis",
+      "question": "Was bedeutet B bei B16?",
+      "answer": "Auslösecharakteristik",
+      "points": 200,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Fachverständnis",
+      "question": "Worin unterscheiden sich B16 und C16?",
+      "answer": "Magnetischer Auslösebereich",
+      "points": 200,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Fachverständnis",
+      "question": "Was bedeutet 6000 auf einem LS?",
+      "answer": "Bemessungsschaltvermögen 6000 A",
+      "points": 200,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Fachverständnis",
+      "question": "Wie lautet die Bemessungsstromregel?",
+      "answer": "I_B ≤ I_N ≤ I_Z",
+      "points": 200,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Fachverständnis",
+      "question": "Was beschreibt I_Z?",
+      "answer": "Zulässige Strombelastbarkeit der Leitung",
+      "points": 200,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Fachverständnis",
+      "question": "Was beschreibt I₁?",
+      "answer": "Kleiner Prüfstrom; keine Auslösung innerhalb der Prüfzeit",
+      "points": 200,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Fachverständnis",
+      "question": "Was beschreibt I₂?",
+      "answer": "Großer Prüfstrom; sichere Auslösung innerhalb der Prüfzeit",
+      "points": 200,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Fachverständnis",
+      "question": "Warum kann C bei hohen Einschaltströmen sinnvoll sein?",
+      "answer": "Vermeidung unerwünschter magnetischer Auslösungen",
+      "points": 200,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Fachverständnis",
+      "question": "Nenne drei Einflüsse auf die Strombelastbarkeit.",
+      "answer": "z. B. Querschnitt, Verlegeart, Temperatur, Häufung, belastete Adern",
+      "points": 200,
+      "penalty": 50,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Rechnen & Transfer",
+      "question": "Berechne I₁ eines B16.",
+      "answer": "18,08 A",
+      "points": 300,
+      "penalty": 100,
+      "think": 15,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Rechnen & Transfer",
+      "question": "Berechne I₂ eines C20.",
+      "answer": "29 A",
+      "points": 300,
+      "penalty": 100,
+      "think": 15,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Rechnen & Transfer",
+      "question": "Ab welchem Strom ist die magnetische Schnellauslösung eines B16 sicher?",
+      "answer": "80 A",
+      "points": 300,
+      "penalty": 100,
+      "think": 15,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Rechnen & Transfer",
+      "question": "Ab welchem Strom ist die magnetische Schnellauslösung eines C16 sicher?",
+      "answer": "160 A",
+      "points": 300,
+      "penalty": 100,
+      "think": 15,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Rechnen & Transfer",
+      "question": "I_Z = 18,5 A: Ist B20 hinsichtlich Überlastschutz zulässig?",
+      "answer": "Nein, 20 A > 18,5 A",
+      "points": 300,
+      "penalty": 100,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Rechnen & Transfer",
+      "question": "Ohmscher Heizlüfter: 2300 W bei 230 V. Betriebsstrom?",
+      "answer": "10 A",
+      "points": 300,
+      "penalty": 100,
+      "think": 15,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Rechnen & Transfer",
+      "question": "Wie lautet die Abschaltbedingung im TN-System?",
+      "answer": "Z_S · I_a ≤ U_0",
+      "points": 300,
+      "penalty": 100,
+      "think": 0,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Rechnen & Transfer",
+      "question": "Berechne die theoretische maximale Schleifenimpedanz für B16 bei U₀ = 230 V und I_a = 5 · I_N.",
+      "answer": "2,875 Ω; ohne weitere Korrekturen",
+      "points": 300,
+      "penalty": 100,
+      "think": 15,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Rechnen & Transfer",
+      "question": "C20 bei 140 A: magnetische Schnellauslösung sicher?",
+      "answer": "Nein, erst ab 200 A sicher",
+      "points": 300,
+      "penalty": 100,
+      "think": 15,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Rechnen & Transfer",
+      "question": "B20 und C20 bei 140 A: bei welchem ist magnetische Schnellauslösung sicher?",
+      "answer": "B20",
+      "points": 300,
+      "penalty": 100,
+      "think": 15,
+      "tie": false,
+      "image": ""
+    },
+    {
+      "category": "Stichfrage",
+      "question": "Was bedeutet ein Toleranzband in einer Kennlinie?",
+      "answer": "Bereich möglicher Auslöse- bzw. Schmelzzeiten",
+      "points": 300,
+      "penalty": 100,
+      "think": 0,
+      "tie": true,
+      "image": ""
+    },
+    {
+      "category": "Stichfrage",
+      "question": "Berechne I/I_N für C20 bei 140 A.",
+      "answer": "7",
+      "points": 300,
+      "penalty": 100,
+      "think": 15,
+      "tie": true,
+      "image": ""
+    },
+    {
+      "category": "Stichfrage",
+      "question": "Wie lautet die Auslösestromregel für Überlastschutz?",
+      "answer": "I₂ ≤ 1,45 · I_Z",
+      "points": 300,
+      "penalty": 100,
+      "think": 0,
+      "tie": true,
+      "image": ""
+    },
+    {
+      "category": "Stichfrage",
+      "question": "Kann man aus einer einzelnen Schmelzzeitkennlinie ohne weitere Angaben eine maximale Ausschaltzeit garantieren?",
+      "answer": "Nein; Toleranzen und gesamte Ausschaltzeit berücksichtigen",
+      "points": 300,
+      "penalty": 100,
+      "think": 0,
+      "tie": true,
+      "image": ""
+    },
+    {
+      "category": "Stichfrage",
+      "question": "Berechne die theoretische maximale Schleifenimpedanz für C20 bei 230 V und I_a = 200 A.",
+      "answer": "1,15 Ω; ohne weitere Korrekturen",
+      "points": 300,
+      "penalty": 100,
+      "think": 15,
+      "tie": true,
+      "image": ""
+    }
+  ]
+}
